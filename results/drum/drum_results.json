@@ -1,0 +1,462 @@
+{
+ "brier": 0.16214285714285712,
+ "calibration": {
+  "B": 999,
+  "C0": {
+   "eps": 0.0,
+   "naive_mean_t": -3.500646022021331,
+   "naive_reject": 0.96,
+   "t1_east_reject": 0.025,
+   "t2_reject": 0.035
+  },
+  "C1_0.10": {
+   "eps": 0.1,
+   "naive_mean_t": -4.278165436533853,
+   "naive_reject": 0.99,
+   "t1_east_reject": 0.38,
+   "t2_reject": 0.08
+  },
+  "C1_0.20": {
+   "eps": 0.2,
+   "naive_mean_t": -5.07551896466475,
+   "naive_reject": 1.0,
+   "t1_east_reject": 0.775,
+   "t2_reject": 0.275
+  },
+  "C1_0.30": {
+   "eps": 0.3,
+   "naive_mean_t": -5.920146542346324,
+   "naive_reject": 1.0,
+   "t1_east_reject": 0.965,
+   "t2_reject": 0.625
+  },
+  "R": 200
+ },
+ "communities": {
+  "Budongo (Sonso)": {
+   "bouts": 73,
+   "informative": 60,
+   "population": "Budongo",
+   "subspecies": "Eastern"
+  },
+  "Budongo (Waibira)": {
+   "bouts": 63,
+   "informative": 37,
+   "population": "Budongo",
+   "subspecies": "Eastern"
+  },
+  "Fongoli (Fongoli)": {
+   "bouts": 12,
+   "informative": 11,
+   "population": "Fongoli",
+   "subspecies": "Western"
+  },
+  "Gombe (Kasekela)": {
+   "bouts": 8,
+   "informative": 7,
+   "population": "Gombe",
+   "subspecies": "Eastern"
+  },
+  "Kibale (Kanyawara)": {
+   "bouts": 17,
+   "informative": 15,
+   "population": "Kibale",
+   "subspecies": "Eastern"
+  },
+  "Nimba (Gahtoy)": {
+   "bouts": 10,
+   "informative": 10,
+   "population": "Nimba",
+   "subspecies": "Western"
+  },
+  "Nimba (Tongbongbon)": {
+   "bouts": 24,
+   "informative": 22,
+   "population": "Nimba",
+   "subspecies": "Western"
+  },
+  "Ta\u00ef (East)": {
+   "bouts": 65,
+   "informative": 60,
+   "population": "Ta\u00ef",
+   "subspecies": "Western"
+  },
+  "Ta\u00ef (Middle)": {
+   "bouts": 22,
+   "informative": 18,
+   "population": "Ta\u00ef",
+   "subspecies": "Western"
+  },
+  "Ta\u00ef (North)": {
+   "bouts": 54,
+   "informative": 47,
+   "population": "Ta\u00ef",
+   "subspecies": "Western"
+  },
+  "Ta\u00ef (South)": {
+   "bouts": 22,
+   "informative": 19,
+   "population": "Ta\u00ef",
+   "subspecies": "Western"
+  }
+ },
+ "data": {
+  "bytes": 512706,
+  "issues": {
+   "hits_mismatch": 3,
+   "index_gaps": 0,
+   "meta_conflicts": 0
+  },
+  "md5": "8e083a279012d704a3240e5e1d3ec12a",
+  "rows": 2186,
+  "url": "https://zenodo.org/api/records/15175482/files/drumming_long.csv/content"
+ },
+ "dropped": {
+  "constant": 1,
+  "nonpositive": 0,
+  "short": 0
+ },
+ "hits_by_subspecies": {
+  "Eastern": {
+   "10": 1,
+   "11": 1,
+   "12": 3,
+   "13": 4,
+   "14": 1,
+   "15": 2,
+   "16": 1,
+   "3": 42,
+   "4": 40,
+   "5": 27,
+   "6": 14,
+   "7": 12,
+   "8": 7,
+   "9": 6
+  },
+  "Western": {
+   "10": 15,
+   "11": 9,
+   "12": 6,
+   "13": 7,
+   "14": 7,
+   "15": 3,
+   "16": 4,
+   "17": 6,
+   "18": 1,
+   "19": 1,
+   "20": 1,
+   "21": 1,
+   "22": 1,
+   "27": 1,
+   "3": 22,
+   "4": 24,
+   "5": 25,
+   "6": 25,
+   "7": 15,
+   "8": 19,
+   "9": 16
+  }
+ },
+ "n_bouts_total": 371,
+ "n_east": 161,
+ "n_individuals": 47,
+ "n_usable": 370,
+ "n_west": 209,
+ "predictions": {
+  "Q1": {
+   "outcome": true,
+   "prior": 0.7
+  },
+  "Q2": {
+   "outcome": true,
+   "prior": 0.8
+  },
+  "Q3": {
+   "outcome": false,
+   "prior": 0.7
+  },
+  "Q4": {
+   "outcome": true,
+   "prior": 0.95
+  },
+  "Q5": {
+   "outcome": true,
+   "prior": 0.75
+  },
+  "Q6": {
+   "outcome": true,
+   "prior": 0.7
+  },
+  "Q7": {
+   "outcome": false,
+   "prior": 0.6
+  }
+ },
+ "quick": false,
+ "seconds": 39.3,
+ "settings": {
+  "B": 9999,
+  "B_cal": 999,
+  "R": 200,
+  "eps": [
+   0.1,
+   0.2,
+   0.3
+  ],
+  "iso_bin": [
+   0.4444444444444444,
+   0.5555555555555556
+  ],
+  "seed": 20261121
+ },
+ "t0": {
+  "corrected": {
+   "df": 321.23953998463196,
+   "mean_a": -0.0840627168772589,
+   "mean_b": -0.014050062224156187,
+   "n_a": 161,
+   "n_b": 209,
+   "p": 0.00851317092409691,
+   "t": -2.647324623444231
+  },
+  "length_only_diff_L": -0.09765539661594377,
+  "naive": {
+   "df": 337.2659281182608,
+   "mean_a": -0.3867767040632958,
+   "mean_b": -0.21910865279424924,
+   "n_a": 161,
+   "n_b": 209,
+   "p": 2.2043407986939614e-08,
+   "t": -5.731944891675395
+  },
+  "naive_5plus_hits": {
+   "df": 124.84780571434571,
+   "mean_a": -0.2725357387427844,
+   "mean_b": -0.1534244474145687,
+   "n_a": 79,
+   "n_b": 163,
+   "p": 0.006683756710709065,
+   "t": -2.7583029549406763
+  },
+  "observed_diff_O": -0.16766805126904655,
+  "paper_df": 337.27,
+  "paper_t": 5.732,
+  "reproduced": true,
+  "share_explained_F": 0.5824329434069834
+ },
+ "t1_east": {
+  "iso": {
+   "B": 9999,
+   "null_max": 140.0,
+   "null_mean": 110.50585058505851,
+   "null_min": 87.0,
+   "null_sd": 7.197784547661614,
+   "obs": 96.0,
+   "p_high": 0.9831,
+   "p_low": 0.0243
+  },
+  "n_bouts": 161,
+  "n_informative": 119,
+  "n_ratios": 546,
+  "npvi": {
+   "B": 9999,
+   "null_max": 14774.343585942463,
+   "null_mean": 13935.541366552508,
+   "null_min": 13161.567764442309,
+   "null_sd": 226.56783242962882,
+   "obs": 15417.327549015767,
+   "p_high": 0.0001,
+   "p_low": 1.0
+  },
+  "r1": {
+   "B": 9999,
+   "exact_expected": -48.73695193695194,
+   "excess_per_informative_bout": -0.1137319110692327,
+   "null_max": -38.386029766526335,
+   "null_mean": -48.750469040773226,
+   "null_min": -59.662629853996144,
+   "null_sd": 2.7747083560873667,
+   "obs": -62.27104935419063,
+   "p_high": 1.0,
+   "p_low": 0.0001
+  },
+  "strata": {
+   "3 hits": {
+    "B": 9999,
+    "exact_expected": -21.0,
+    "mean_r1": -0.5,
+    "n_bouts": 42,
+    "null_max": -21.0,
+    "null_mean": -21.0,
+    "null_min": -21.0,
+    "null_sd": 0.0,
+    "obs": -21.0,
+    "p_high": 1.0,
+    "p_low": 1.0
+   },
+   "4 hits": {
+    "B": 9999,
+    "exact_expected": -13.333333333333334,
+    "mean_r1": -0.49351814983776626,
+    "n_bouts": 40,
+    "null_max": -7.635074830031354,
+    "null_mean": -13.33861569882762,
+    "null_min": -18.653520840377276,
+    "null_sd": 1.5027355730103742,
+    "obs": -19.74072599351065,
+    "p_high": 1.0,
+    "p_low": 0.0001
+   },
+   "5-6 hits": {
+    "B": 9999,
+    "exact_expected": -9.55,
+    "mean_r1": -0.3047331719230624,
+    "n_bouts": 41,
+    "null_max": -2.607533181823973,
+    "null_mean": -9.540677997062277,
+    "null_min": -15.541972477581844,
+    "null_sd": 1.699089673576542,
+    "obs": -12.494060048845558,
+    "p_high": 0.9585,
+    "p_low": 0.0416
+   },
+   "7+ hits": {
+    "B": 9999,
+    "exact_expected": -4.853618603618604,
+    "mean_r1": -0.2377964029430108,
+    "n_bouts": 38,
+    "null_max": 1.4332145540961672,
+    "null_mean": -4.871175344883333,
+    "null_min": -10.708026486046752,
+    "null_sd": 1.6185540888351704,
+    "obs": -9.03626331183441,
+    "p_high": 0.995,
+    "p_low": 0.0051
+   }
+  }
+ },
+ "t1_west": {
+  "iso": {
+   "B": 9999,
+   "null_max": 422.0,
+   "null_mean": 372.7656765676568,
+   "null_min": 333.0,
+   "null_sd": 12.166503309511656,
+   "obs": 369.0,
+   "p_high": 0.632,
+   "p_low": 0.3987
+  },
+  "n_bouts": 209,
+  "n_informative": 187,
+  "n_ratios": 1268,
+  "npvi": {
+   "B": 9999,
+   "null_max": 11774.859794078933,
+   "null_mean": 11244.333562639693,
+   "null_min": 10696.381068521041,
+   "null_sd": 145.57209246401524,
+   "obs": 11536.72201550762,
+   "p_high": 0.0246,
+   "p_low": 0.9755
+  },
+  "r1": {
+   "B": 9999,
+   "exact_expected": -42.85724542914945,
+   "excess_per_informative_bout": -0.01570301072111576,
+   "null_max": -28.515293176768914,
+   "null_mean": -42.875748145380065,
+   "null_min": -55.08568900777704,
+   "null_sd": 3.3759841735402536,
+   "obs": -45.7937084339981,
+   "p_high": 0.8089,
+   "p_low": 0.1912
+  },
+  "strata": {
+   "3 hits": {
+    "B": 9999,
+    "exact_expected": -11.0,
+    "mean_r1": -0.5,
+    "n_bouts": 22,
+    "null_max": -11.0,
+    "null_mean": -11.0,
+    "null_min": -11.0,
+    "null_sd": 0.0,
+    "obs": -11.0,
+    "p_high": 1.0,
+    "p_low": 1.0
+   },
+   "4 hits": {
+    "B": 9999,
+    "exact_expected": -8.0,
+    "mean_r1": -0.4077301460593082,
+    "n_bouts": 24,
+    "null_max": -3.858707346668176,
+    "null_mean": -8.00233174348118,
+    "null_min": -12.868712388218805,
+    "null_sd": 1.1553081343809135,
+    "obs": -9.785523505423397,
+    "p_high": 0.9396,
+    "p_low": 0.0605
+   },
+   "5-6 hits": {
+    "B": 9999,
+    "exact_expected": -11.25,
+    "mean_r1": -0.21039970526053403,
+    "n_bouts": 50,
+    "null_max": -4.196732658215503,
+    "null_mean": -11.246638138592676,
+    "null_min": -18.506595391147627,
+    "null_sd": 2.031291198633444,
+    "obs": -10.519985263026701,
+    "p_high": 0.3628,
+    "p_low": 0.6373
+   },
+   "7+ hits": {
+    "B": 9999,
+    "exact_expected": -12.607245429149454,
+    "mean_r1": -0.1282141563322832,
+    "n_bouts": 113,
+    "null_max": -3.9254914940757035,
+    "null_mean": -12.626778263306216,
+    "null_min": -22.301530423353302,
+    "null_sd": 2.447144599017655,
+    "obs": -14.488199665548,
+    "p_high": 0.7783,
+    "p_low": 0.2218
+   }
+  }
+ },
+ "t2": {
+  "community": {
+   "D": -0.0980289003481169,
+   "k_east": 4,
+   "n_relabel": 330,
+   "n_units": 11,
+   "p_two": 0.10303030303030303
+  },
+  "community_raw_r1": {
+   "D": -0.16075292884500397,
+   "k_east": 4,
+   "n_relabel": 330,
+   "n_units": 11,
+   "p_two": 0.021212121212121213
+  },
+  "population": {
+   "D": -0.09802890034811691,
+   "k_east": 3,
+   "n_relabel": 20,
+   "n_units": 6,
+   "p_two": 0.2
+  }
+ },
+ "verdicts": {
+  "east_smoother_than_arrangement": false,
+  "power_eps_0.20": 0.775,
+  "size_C0": 0.025,
+  "t1_east": "ALTERNATION_BEYOND_ARRANGEMENT",
+  "t1_west": "UNDERPOWERED",
+  "t2": "NO_DIFFERENCE_UNDERPOWERED",
+  "t2_power_eps_0.20": 0.275,
+  "west_smoother_than_arrangement": false
+ }
+}
